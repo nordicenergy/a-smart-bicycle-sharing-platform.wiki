@@ -1,9 +1,7 @@
-Welcome to the a-smart-bicycle-sharing-platform wiki!
+# ReBike workshop instructions
 
 
-ReBike workshop instructions
-
-Instructions ReBike Workshop
+### Instructions ReBike Workshop
 
 Welcome to the step-by-step guide to using the Lisk.Bike application with ReBike Alpha SDK. This app showcases the possibilities of ReBike custom transactions in the real world.
 
